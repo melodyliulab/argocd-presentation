@@ -4,6 +4,7 @@ title: Argo CD Presentation
 highlighter: shiki
 transition: slide-left
 mdc: true
+css: style.css
 ---
 
 <LangSwitch />
