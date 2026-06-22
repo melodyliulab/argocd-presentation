@@ -222,4 +222,5 @@ class: text-center
 </div>
 
 <div class="mt-10 text-lg font-semibold">{{ $t('p6_thanks') }}</div>
-<div class="mt-2 text-sm opacity-60">{{ $t('p6_resources') }}</div>
+<div class="mt-2 text-sm opacity-60" v-html="$t('p6_resources')"></div>
+<div class="mt-2 text-sm opacity-60" v-html="$t('p6_slides')"></div>

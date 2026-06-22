@@ -13,9 +13,9 @@ export default ({ app }: any) => {
         footer: "Argo CD for Beginners",
 
         // Page 1 - Title
-        title: "What is Argo CD?",
+        title: "Brief Introduction to Argo CD",
         desc: "A GitOps Continuous Delivery tool for Kubernetes",
-        subtitle: "A beginner-friendly introduction · no cloud background needed",
+        subtitle: "Author: Song Liu",
 
         // Page 2 - The Problem
         p2_title: "The Problem: Manual Deployment is Risky",
@@ -73,7 +73,8 @@ export default ({ app }: any) => {
         p6_s3: "Argo CD keeps your cluster automatically in sync with Git",
         p6_s4: "Result: faster, safer, more transparent deployments",
         p6_thanks: "Thank you! Questions welcome 🙌",
-        p6_resources: "Learn more: argo-cd.readthedocs.io"
+        p6_resources: "Learn more: <a href=\"https://argo-cd.readthedocs.io\" target=\"_blank\" rel=\"noopener noreferrer\">argo-cd.readthedocs.io</a>",
+        p6_slides: "Slides: <a href=\"https://github.com/melodyliulab/argocd-presentation\" target=\"_blank\" rel=\"noopener noreferrer\">github.com/melodyliulab/argocd-presentation</a>"
       },
       zh: {
         // shared
@@ -81,7 +82,7 @@ export default ({ app }: any) => {
         footer: "Argo CD 新手入门",
 
         // Page 1 - Title
-        title: "什么是 Argo CD？",
+        title: "Argo CD 简介",
         desc: "一款用于 Kubernetes 的 GitOps 持续交付工具",
         subtitle: "Author: Song Liu",
 
@@ -141,7 +142,8 @@ export default ({ app }: any) => {
         p6_s3: "Argo CD 让集群自动与 Git 保持同步",
         p6_s4: "结果：更快、更安全、更透明的部署流程",
         p6_thanks: "谢谢大家！欢迎提问 🙌",
-        p6_resources: "了解更多：argo-cd.readthedocs.io"
+        p6_resources: "了解更多：<a href=\"https://argo-cd.readthedocs.io\" target=\"_blank\" rel=\"noopener noreferrer\">argo-cd.readthedocs.io</a>",
+        p6_slides: "Slides：<a href=\"https://github.com/melodyliulab/argocd-presentation\" target=\"_blank\" rel=\"noopener noreferrer\">github.com/melodyliulab/argocd-presentation</a>"
       }
     }
   })
